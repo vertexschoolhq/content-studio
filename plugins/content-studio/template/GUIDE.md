@@ -4,10 +4,10 @@ Two parts. First the folders, then how a reel is actually made out of code.
 
 ## 1. The folders
 
-You never run anything yourself. You talk to Claude in VS Code; Claude runs what is in here.
+You never run anything yourself. You talk to Claude in the Claude desktop app (the Code tab, with this folder picked); Claude runs what is in here.
 
 ```
-Content Studio/                 <- open THIS folder in VS Code; Claude works from here
+Content Studio/                 <- pick THIS folder in the Claude desktop app; Claude works from here
 |
 |- CLAUDE.md                    Claude reads this at the start of every session: the house rules
 |- GUIDE.md                     this file

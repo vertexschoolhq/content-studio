@@ -44,8 +44,8 @@ learning how you talk"). They can stop anywhere; progress is saved and this skil
 2. If there is one, read `profile/onboarding.json` and continue at the first step that is not `done`. If they
    passed a step number, redo that step only. If they say they want a second, separate workspace, start at
    step 1 for the new folder instead of continuing the recorded one.
-3. If a workspace exists but this session's folder is a different one, tell them to open the workspace folder
-   in VS Code (File > Open Folder) and run `/content-studio:onboard` there: its CLAUDE.md only loads when a
+3. If a workspace exists but this session's folder is a different one, tell them to start a new session in the
+   Claude desktop app's Code tab with the workspace folder picked, and run `/content-studio:onboard` there: its CLAUDE.md only loads when a
    session starts inside it.
 
 ## Step 1 - Welcome (2 minutes)
@@ -65,7 +65,7 @@ learns from their own content. Then settle where the workspace goes, with at mos
    yet). For every required check that is not ok, list what is missing, what it is for (the `why` field) and
    the `fix` command, in a short table: one row per fix, so Node.js and npm are one row. One yes, then run the
    fixes in order. After a `winget` install the new program is often not on PATH until a new terminal: if a
-   re-check still fails, tell them to restart VS Code and run this skill again (progress is kept). If nothing
+   re-check still fails, tell them to close the Claude desktop app, open it again and run this skill again (progress is kept). If nothing
    is missing, say so in one line and go on. "Python 3.10+" means 3.10 or anything newer.
    **If they say no to installing:** stop here. Nothing has been created or recorded. Tell them they can run
    `/content-studio:onboard` again whenever they are ready, or install those programs themselves from each
@@ -83,8 +83,8 @@ learns from their own content. Then settle where the workspace goes, with at mos
 7. Write `profile/onboarding.json` with steps 1 and 2 done.
 8. **If the workspace is the folder this chat is open in** (the normal case): read `CLAUDE.md` and `GUIDE.md`
    from it now, because files created during a session are not loaded automatically, then go straight on to
-   step 3 in this same chat. **If it is another folder**: tell them to open it in VS Code and run
-   `/content-studio:onboard` again; stop here.
+   step 3 in this same chat. **If it is another folder**: tell them to start a new session in the
+   Claude desktop app's Code tab with that folder picked, and run `/content-studio:onboard` again; stop here.
 
 ## Step 3 - Who you are (5 minutes)
 

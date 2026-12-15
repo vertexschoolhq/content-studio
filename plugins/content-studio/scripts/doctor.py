@@ -112,7 +112,7 @@ def checks(workspace, bonus=False):
     add("yt-dlp", ytdlp, ytdlp or "", "winget install yt-dlp.yt-dlp", why="game or reference footage from YouTube")
     add("Claude Code command line", which("claude"), out(["claude", "--version"]) if which("claude") else "",
         "npm install -g @anthropic-ai/claude-code   (then: claude auth login)", required=False,
-        why="only for the automatic game-breakdown tools; everything you do with Claude in VS Code works without it")
+        why="only for the automatic game-breakdown tools; everything you do with Claude in the desktop app works without it")
     add("Pillow (Python)", module("PIL"), "", f'"{sys.executable}" -m pip install pillow', why="contact sheets")
     watch = python_script("watch-skill")
     add("watch-skill", watch, watch or "", f'"{sys.executable}" -m pip install watch-skill==1.4.3',

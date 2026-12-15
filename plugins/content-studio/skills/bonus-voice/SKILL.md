@@ -30,8 +30,8 @@ Read `profile/profile.json` first. If it is missing, onboarding has not run: off
    recordings, that voice's ID, and an API key. They make these on ElevenLabs' own site; you cannot do it for
    them, and you never ask for the password. If they don't have a cloned voice yet, tell them that is the first
    thing to do there, and stop until they say it is ready.
-3. **The two values go in a file, never in the chat.** Open `tools/.env` for them in VS Code
-   (`code tools/.env`; if it is missing, copy `tools/.env.example` to `tools/.env` first). Point at the two lines
+3. **The two values go in a file, never in the chat.** Open `tools/.env` for them in Notepad
+   (run `notepad tools\.env` yourself; if it is missing, copy `tools/.env.example` to `tools/.env` first). Point at the two lines
    `ELEVENLABS_API_KEY=` and `ELEVENLABS_VOICE_ID=`; they paste each value after the `=` and save.
    - If they paste a key into the chat, tell them at once to delete that key on ElevenLabs' site and make a new
      one, because a key in a chat is no longer private. Do not use the pasted one.

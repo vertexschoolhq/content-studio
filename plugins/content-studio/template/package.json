@@ -1,0 +1,52 @@
+{
+  "name": "content-studio-workspace",
+  "version": "1.0.0",
+  "description": "Content Studio: your reels, your look, built with Claude",
+  "repository": {},
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@remotion/captions": "4.0.522",
+    "@remotion/cli": "4.0.522",
+    "@remotion/fonts": "4.0.522",
+    "@remotion/install-whisper-cpp": "4.0.522",
+    "@remotion/layout-utils": "4.0.522",
+    "@remotion/media": "4.0.522",
+    "@remotion/player": "4.0.522",
+    "@remotion/tailwind-v4": "4.0.522",
+    "mediabunny": "1.55.5",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.522",
+    "tailwindcss": "4.0.0",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.522",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "esbuild": "0.28.1",
+    "eslint": "9.19.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "typecheck": "tsc --noEmit",
+    "release": "node package/tools/python.mjs package/tools/release.py",
+    "transcribe": "node scripts/reel/transcribe.mjs",
+    "measure": "node scripts/reel/measure.mjs",
+    "align": "node scripts/reel/align.mjs",
+    "render:reel": "node scripts/reel/render.mjs",
+    "studio": "node studio/server.mjs --open"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

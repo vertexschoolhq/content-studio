@@ -1,0 +1,20 @@
+node_modules
+dist
+out
+.env
+.env.local
+whisper.cpp/
+# Media stays on disk but out of Git; code, plans, fonts and small stills are tracked.
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.bin
+*.exe
+*.dll
+!public/starter/vo.mp3
+# The library index points at your footage; thumbnails are rebuilt on demand.
+library/sheets/
+library/.watch/
